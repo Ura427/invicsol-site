@@ -1,4 +1,4 @@
-import type { RatingSummary } from '@/entities/review/queries';
+import type { RatingSummary } from '@/entities/review/summary';
 
 interface StationJsonLdInput {
   title: string;

@@ -13,7 +13,7 @@ import {
   type ReviewFieldError,
   type ReviewFieldErrors,
 } from '@/entities/review/parse';
-import type { RatingSummary } from '@/entities/review/queries';
+import type { RatingSummary } from '@/entities/review/summary';
 import { TextField } from '@/shared/ui/TextField';
 import { Textarea } from '@/shared/ui/Textarea';
 import { Button } from '@/shared/ui/Button';

@@ -5,7 +5,7 @@ import {
   REVIEW_TEXT_MAX,
   AUTHOR_NAME_MAX,
 } from '../parse';
-import { summarize } from '../queries';
+import { summarize } from '../summary';
 
 const row = {
   id: 'r1',
