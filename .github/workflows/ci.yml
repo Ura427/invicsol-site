@@ -10,9 +10,6 @@ name: CI
 #                        production once one exists — this repo doesn't have
 #                        a separate one set up yet, so until then this
 #                        secret is the same database the site itself reads.
-#   DIRECT_URL         — the same database without "-pooler" in the host. Used
-#                        by migrate/seed: Neon's pooler can leave Prisma's
-#                        migration lock held. Falls back to DATABASE_URL.
 #   AUTH_SECRET        — any random string; only needs to exist for
 #                        NextAuth's config to initialize during the build.
 # Optional:
@@ -28,7 +25,6 @@ on:
 
 env:
   DATABASE_URL: ${{ secrets.DATABASE_URL }}
-  DIRECT_URL: ${{ secrets.DIRECT_URL }}
   AUTH_SECRET: ${{ secrets.AUTH_SECRET }}
   TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
   TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
