@@ -11,7 +11,7 @@
     "test": "jest",
     "test:e2e": "playwright test",
     "postinstall": "prisma generate",
-    "prebuild": "tsx scripts/generate-image-manifest.ts && prisma migrate deploy && prisma db seed",
+    "prebuild": "tsx scripts/generate-image-manifest.ts && tsx scripts/migrate.ts",
     "db:reset": "prisma migrate reset --force",
     "admin:create": "tsx scripts/create-admin.ts",
     "db:regen": "node -e \"require('fs').rmSync('src/generated/prisma',{recursive:true,force:true})\" && prisma generate",
