@@ -10,6 +10,6 @@ export default defineConfig({
   // The CLI (migrate, seed) needs a direct connection: Neon's pooler can leave
   // Prisma's migration advisory lock held. The app itself keeps DATABASE_URL.
   datasource: {
-    url: process.env['DIRECT_URL'] ?? process.env['DATABASE_URL'],
+    url: process.env['DIRECT_URL'] || process.env['DATABASE_URL'],
   },
 });
